@@ -47,10 +47,26 @@ Calm Breath guides users through mindful breathing exercises, combining:
 ### Online
 Visit the live demo: **[calm-breath-guide.netlify.app](https://calm-breath-guide.netlify.app)**
 
+
 ### Local setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
+
+
+1. **Clona il repository:** `git clone https://github.com/RoAvila77/Calm-Breath-Voice.git`
+
+2. **Vai nella cartella:** `cd Calm-Breath-Voice`
+
+3. **Installa le dipendenze:** `pip install -r requirements.txt`
+
+4. **Avvia l'app:** `python app.py`
+
+   
+## 👩‍💻 Developer
+
+Software developer focused on building interactive web and mobile applications with audio integration, multilingual interfaces, and responsive design. I turn ideas into functional, accessible products.
+
+
+© 2026 Calm Breath • Mindfulness App
+   
 
 
 
