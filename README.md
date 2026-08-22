@@ -52,7 +52,5 @@ Visit the live demo: **[calm-breath-guide.netlify.app](https://calm-breath-guide
    ```bash
    git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
 
-   ```bash
-   git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
 
 
