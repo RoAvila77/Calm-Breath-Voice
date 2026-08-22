@@ -1,22 +1,22 @@
-&lt;div align="center"&gt;
+<div align="center">
 
 # 🌬️ Calm Breath
 
-**App web e mobile di respirazione guidata con voce multilingue e suoni ambientali**
+**A multilingual web & mobile breathing guide with ambient sounds and voice guidance**
 
-🌐 [Demo Live](https://calm-breath-guide.netlify.app)
+🌐 [Live Demo](https://calm-breath-guide.netlify.app)
 
-&lt;/div&gt;
+</div>
 
 ---
 
-## ✨ Cosa fa
+## ✨ What it does
 
-Calm Breath guida l'utente attraverso esercizi di respirazione consapevole, combinando:
-- 🗣️ **Istruzioni vocali** in italiano, spagnolo, inglese e portoghese
-- 🎵 **Suoni ambientali** rilassanti: zen, pioggia
-- ⏱️ **Timer sincronizzato** per inspirazione, trattenimento ed espirazione
-- 📱 **Design responsive**: funziona su desktop, tablet e smartphone
+Calm Breath guides users through mindful breathing exercises, combining:
+- 🗣️ **Voice instructions** in Italian, Spanish, English, and Portuguese
+- 🎵 **Ambient sounds**: zen, rain
+- ⏱️ **Synchronized timer** for inhale, hold, and exhale cycles
+- 📱 **Responsive design**: works on desktop, tablet, and mobile
 
 ---
 
@@ -31,25 +31,27 @@ Calm Breath guida l'utente attraverso esercizi di respirazione consapevole, comb
 <img width="1920" height="859" alt="Image" src="https://github.com/user-attachments/assets/38c8597f-0e31-40ef-a320-afc5e4533d53" />
 
 ---
+ 🛠️ Tech Stack
 
-## 🛠️ Tecnologie
-
-- **Python** — backend e logica applicativa
-- **HTML / CSS** — interfaccia grafica e stile
-- **JavaScript** — interattività lato client
-- **Sintesi vocale (TTS)** — guida audio multilingue
-- **Audio API** — gestione suoni ambientali
-- **Netlify** — deploy e hosting
+- **Python** — backend and application logic
+- **HTML / CSS** — user interface and styling
+- **JavaScript** — client-side interactivity
+- **Text-to-Speech (TTS)** — multilingual voice guidance
+- **Web Audio API** — ambient sound management
+- **Netlify** — deployment and hosting
 
 ---
 
-## 🚀 Come si usa
+## 🚀 How to use
 
 ### Online
-Visita direttamente la demo: **[calm-breath-guide.netlify.app](https://calm-breath-guide.netlify.app)**
+Visit the live demo: **[calm-breath-guide.netlify.app](https://calm-breath-guide.netlify.app)**
 
-### In locale
-1. Clona il repository:
+### Local setup
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
+
    ```bash
    git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
 
