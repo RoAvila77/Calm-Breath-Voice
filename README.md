@@ -22,7 +22,13 @@ Calm Breath guida l'utente attraverso esercizi di respirazione consapevole, comb
 
 ## 🖼️ Screenshot
 
-*(Aggiungi qui uno screenshot dell'app aperta nel browser)*
+<img width="1080" height="2030" alt="Image" src="https://github.com/user-attachments/assets/911ad841-b690-4662-b8c2-2e4a6e963e51" />
+
+<img width="1080" height="2015" alt="Image" src="https://github.com/user-attachments/assets/9e22a8c7-5807-48a6-92f5-a94b987f2ec3" />
+
+<img width="1920" height="866" alt="Image" src="https://github.com/user-attachments/assets/46c16612-539c-4ff5-9c52-c56a1c7be8cc" />
+
+<img width="1920" height="859" alt="Image" src="https://github.com/user-attachments/assets/38c8597f-0e31-40ef-a320-afc5e4533d53" />
 
 ---
 
