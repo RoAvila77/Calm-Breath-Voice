@@ -14,7 +14,7 @@
 
 Calm Breath guida l'utente attraverso esercizi di respirazione consapevole, combinando:
 - 🗣️ **Istruzioni vocali** in italiano, spagnolo, inglese e portoghese
-- 🎵 **Suoni ambientali** rilassanti: zen, bosco, pioggia
+- 🎵 **Suoni ambientali** rilassanti: zen, pioggia
 - ⏱️ **Timer sincronizzato** per inspirazione, trattenimento ed espirazione
 - 📱 **Design responsive**: funziona su desktop, tablet e smartphone
 
