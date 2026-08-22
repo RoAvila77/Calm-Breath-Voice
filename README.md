@@ -1,11 +1,50 @@
-<div align="center">
+&lt;div align="center"&gt;
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 🌬️ Calm Breath
 
-  <h1>Built with AI Studio</h2>
+**App web e mobile di respirazione guidata con voce multilingue e suoni ambientali**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+🌐 [Demo Live](https://calm-breath-guide.netlify.app)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+&lt;/div&gt;
 
-</div>
+---
+
+## ✨ Cosa fa
+
+Calm Breath guida l'utente attraverso esercizi di respirazione consapevole, combinando:
+- 🗣️ **Istruzioni vocali** in italiano, spagnolo, inglese e portoghese
+- 🎵 **Suoni ambientali** rilassanti: zen, bosco, pioggia
+- ⏱️ **Timer sincronizzato** per inspirazione, trattenimento ed espirazione
+- 📱 **Design responsive**: funziona su desktop, tablet e smartphone
+
+---
+
+## 🖼️ Screenshot
+
+*(Aggiungi qui uno screenshot dell'app aperta nel browser)*
+
+---
+
+## 🛠️ Tecnologie
+
+- **Python** — backend e logica applicativa
+- **HTML / CSS** — interfaccia grafica e stile
+- **JavaScript** — interattività lato client
+- **Sintesi vocale (TTS)** — guida audio multilingue
+- **Audio API** — gestione suoni ambientali
+- **Netlify** — deploy e hosting
+
+---
+
+## 🚀 Come si usa
+
+### Online
+Visita direttamente la demo: **[calm-breath-guide.netlify.app](https://calm-breath-guide.netlify.app)**
+
+### In locale
+1. Clona il repository:
+   ```bash
+   git clone https://github.com/RoAvila77/Calm-Breath-Voice.git
+
+
